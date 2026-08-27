@@ -1,0 +1,24 @@
+[project]
+name = "clip-transfer"
+version = "0.1.0"
+description = "基于剪贴板的无影云电脑文件传输工具（收发一体 GUI）"
+readme = "doc/架构设计.md"
+requires-python = ">=3.9"
+dependencies = [
+    "cryptography>=42",
+    "PySide6>=6.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 构建产物（PyInstaller）
+build/
+dist/
+*.spec
+
+# 运行时数据
+state/
+received/
+logs/
+verify_exe.ps1
+
+# 诊断脚本产物
+diag_chunks/
+received_diag/
+diagnose_log.txt
+diagnose_err.txt
+
+# 测试缓存
+.pytest_cache/
